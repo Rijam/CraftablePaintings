@@ -15,7 +15,7 @@ namespace CraftablePaintings.Tiles
 			TileObjectData.newTile.CopyFrom(TileObjectData.Style2x2);
 			TileObjectData.newTile.Height = 3;
 			TileObjectData.newTile.Origin = new Point16(1, 2);
-			TileObjectData.newTile.CoordinateHeights = new[] { 16, 16, 16 };
+			TileObjectData.newTile.CoordinateHeights = [16, 16, 16];
 			TileObjectData.addTile(Type);
 			AddMapEntry(new Color(148, 148, 94), CreateMapEntryName());
 		}

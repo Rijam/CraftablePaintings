@@ -21,8 +21,7 @@ namespace CraftablePaintings
 		//Adapted from absoluteAquarian's GraphicsLib
 		public override object Call(params object[] args)
 		{
-			if (args is null)
-				throw new ArgumentNullException(nameof(args));
+			ArgumentNullException.ThrowIfNull(args);
 
 			if (args[0] is not string function)
 				throw new ArgumentException("Expected a function name for the first argument");

@@ -133,10 +133,16 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.WhitePaint)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Painter Graveyard
-			Recipe.Create(ItemID.Nevermore)
+            Recipe.Create(ItemID.WinterAtVaringskollen)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.WhitePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Painter Graveyard
+            Recipe.Create(ItemID.Nevermore)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.BlackPaint)
 				.AddTile(ModContent.TileType<EaselTile>())
@@ -251,10 +257,17 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.Bone)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Traveling Merchant
-			Recipe.Create(ItemID.KargohsSummon)
+            Recipe.Create(ItemID.PaintingRPlace2023) // r/Terraria 2023
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.SkyBluePaint)
+                .AddIngredient(ItemID.Bone)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Traveling Merchant
+            Recipe.Create(ItemID.KargohsSummon)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.PurplePaint)
 				.AddTile(ModContent.TileType<EaselTile>())
@@ -384,10 +397,40 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.SkyBluePaint)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Truffle
-			Recipe.Create(ItemID.MySon)
+            Recipe.Create(ItemID.HeroesFromAnotherWorld)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.SkyBluePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.StickmanVsTerrTerr)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.BlackPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.CozyWindow)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.GreenPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.PaintingGermanZenith)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.LimePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.PaintingGermanBeer)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.OrangePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Truffle
+            Recipe.Create(ItemID.MySon)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.BluePaint)
 				.AddTile(ModContent.TileType<EaselTile>())
@@ -400,10 +443,16 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.BlackPaint)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Desert Underground Cabins
-			Recipe.Create(ItemID.AndrewSphinx)
+            Recipe.Create(ItemID.PaintingKaguya)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.LimePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Desert Underground Cabins
+            Recipe.Create(ItemID.AndrewSphinx)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.YellowPaint)
 				.AddTile(ModContent.TileType<EaselTile>())
@@ -681,10 +730,28 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.DeepSkyBluePaint)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Dungeon
-			Recipe.Create(ItemID.BloodMoonRising)
+            Recipe.Create(ItemID.BannerOfTheBeast)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.PurplePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.PaintingBouldChoices)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.GrayPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.PaintingRemix)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.BlackPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Dungeon
+            Recipe.Create(ItemID.BloodMoonRising)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.RedPaint)
 				.AddIngredient(ItemID.Bone)
@@ -858,10 +925,17 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.Bone)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Underworld
-			Recipe.Create(ItemID.DarkSoulReaper)
+            Recipe.Create(ItemID.PaintingDarkForebodings)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.PurplePaint)
+                .AddIngredient(ItemID.Bone)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Underworld
+            Recipe.Create(ItemID.DarkSoulReaper)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.DeepRedPaint)
 				.AddIngredient(ItemID.AshBlock)
@@ -996,10 +1070,28 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.SkyBluePaint)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
 
-			#region Jungle Temple
-			Recipe.Create(ItemID.LizardKing)
+            Recipe.Create(ItemID.PaintingItsScragglinTime)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.GreenPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.ThisIsCanonNow) // Brasilian Skies
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.OrangePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.OfSeaAndDreams)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.BluePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region Jungle Temple
+            Recipe.Create(ItemID.LizardKing)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.LimePaint)
 				.AddIngredient(ItemID.LihzahrdBrick)
@@ -1145,9 +1237,43 @@ namespace CraftablePaintings
 				.AddIngredient(ItemID.BrownPaint)
 				.AddTile(ModContent.TileType<EaselTile>())
 				.Register();
-			#endregion
+            #endregion
 
-			bool craftModdedPaintings = ModContent.GetInstance<CraftablePaintingsConfigServer>().CraftModdedPaintings;
+            #region Living Tree
+            Recipe.Create(ItemID.TheRunicPixie)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.PinkPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            #region From enemies
+            Recipe.Create(ItemID.QueenOfBees)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.PinkPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.TheSeaOfSilence)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.BlackPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.Crystallize)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.PurplePaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+
+            Recipe.Create(ItemID.EaterOfLife)
+                .AddIngredient(ModContent.ItemType<Canvas>())
+                .AddIngredient(ItemID.GrayPaint)
+                .AddTile(ModContent.TileType<EaselTile>())
+                .Register();
+            #endregion
+
+            bool craftModdedPaintings = ModContent.GetInstance<CraftablePaintingsConfigServer>().CraftModdedPaintings;
 			int resultItem;
 
 			#region SGAmod (Disabled)

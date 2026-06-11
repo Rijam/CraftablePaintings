@@ -29,7 +29,7 @@ namespace CraftablePaintings.Items
 		public override void AddRecipes()
 		{
 			CreateRecipe()
-				.AddRecipeGroup(RecipeGroupID.Wood, 6)
+				.AddRecipeGroup(RecipeGroups.Wood, 6)
 				.AddIngredient(ModContent.ItemType<Canvas>())
 				.AddIngredient(ItemID.Paintbrush)
 				.AddTile(TileID.Sawmill)

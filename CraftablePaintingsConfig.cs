@@ -39,7 +39,7 @@ namespace CraftablePaintings
 			return false;
 		}
 
-		public override bool AcceptClientChanges(ModConfig pendingConfig, int whoAmI, ref string message)
+		public override bool AcceptClientChanges(ModConfig pendingConfig, int whoAmI, ref NetworkText message)
 		{
 			if (Main.netMode == NetmodeID.SinglePlayer)
 			{
@@ -48,8 +48,7 @@ namespace CraftablePaintings
 
 			if (!IsPlayerLocalServerOwner(whoAmI))
 			{
-				//message = NetworkText.FromKey("Mods.CraftablePaintings.Configs.CraftablePaintingsConfigServer.MultiplayerMessage");
-				message = Language.GetTextValue("Mods.CraftablePaintings.Configs.CraftablePaintingsConfigServer.MultiplayerMessage");
+				message = NetworkText.FromKey("Mods.CraftablePaintings.Configs.CraftablePaintingsConfigServer.MultiplayerMessage");
 				return false;
 			}
 			return base.AcceptClientChanges(pendingConfig, whoAmI, ref message);
